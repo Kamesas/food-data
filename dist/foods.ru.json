@@ -10669,8 +10669,8 @@
 {"id":2708358,"type":"fndds","name":"Макароны, цельнозерновые, вареные","calories":148,"protein":5.95,"fat":1.7,"carb":29.9,"fiber":3.9,"iron":1.71,"magnesium":54,"calcium":13,"vitaminD":0,"omega3":0},
 {"id":2708359,"type":"fndds","name":"Макароны, без глютена, вареные","calories":179,"protein":3.2,"fat":1,"carb":38,"fiber":1.4,"iron":0.22,"magnesium":11,"calcium":2,"vitaminD":0,"omega3":2},
 {"id":2708360,"type":"fndds","name":"Каша","calories":64,"protein":2.21,"fat":1.09,"carb":11.4,"fiber":1.7,"iron":0.68,"magnesium":24,"calcium":12,"vitaminD":0,"omega3":0},
-{"id":2708361,"type":"fndds","name":"Перловая каша","calories":139,"protein":2.2,"fat":2.74,"carb":27.2,"fiber":3.7,"iron":1.28,"magnesium":21,"calcium":11,"vitaminD":0.1,"omega3":0},
-{"id":2708362,"type":"fndds","name":"Гречка, вареная","calories":118,"protein":3.24,"fat":3.97,"carb":19,"fiber":2.6,"iron":0.76,"magnesium":49,"calcium":8,"vitaminD":0.1,"omega3":1},
+{"id":2708361,"type":"fndds","name":"Перловая каша, с жиром","calories":139,"protein":2.2,"fat":2.74,"carb":27.2,"fiber":3.7,"iron":1.28,"magnesium":21,"calcium":11,"vitaminD":0.1,"omega3":0},
+{"id":2708362,"type":"fndds","name":"Гречка, вареная, с жиром","calories":118,"protein":3.24,"fat":3.97,"carb":19,"fiber":2.6,"iron":0.76,"magnesium":49,"calcium":8,"vitaminD":0.1,"omega3":1},
 {"id":2708363,"type":"fndds","name":"Кукурузная крупа, вареная","calories":71,"protein":1.19,"fat":1.84,"carb":12.2,"fiber":0.7,"iron":0.45,"magnesium":7,"calcium":4,"vitaminD":0,"omega3":0},
 {"id":2708364,"type":"fndds","name":"Кукурузная крупа, обычная или быстрого приготовления, на воде","calories":71,"protein":1.19,"fat":1.84,"carb":12.2,"fiber":0.7,"iron":0.45,"magnesium":7,"calcium":4,"vitaminD":0,"omega3":0},
 {"id":2708365,"type":"fndds","name":"Кукурузная крупа, обычная или быстрого приготовления, на воде, без масла","calories":58,"protein":1.2,"fat":0.28,"carb":12.4,"fiber":0.7,"iron":0.46,"magnesium":7,"calcium":4,"vitaminD":0,"omega3":0},
@@ -13170,7 +13170,8 @@
 {"id":9000045,"type":"own","name":"Батончик Mars (Марс)","calories":448,"protein":4.4,"fat":16.7,"carb":69.3,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":51},
 {"id":9000046,"type":"own","name":"Шоколадное яйцо Kinder Surprise (Киндер Сюрприз)","calories":552,"protein":8.1,"fat":34.2,"carb":52.3,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":20},
 {"id":9000047,"type":"own","name":"Печень трески, консервированная","calories":613,"protein":4.2,"fat":65.7,"carb":1.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
-{"id":9000048,"type":"own","name":"Салат винегрет","calories":91.06,"protein":1.47,"fat":5.01,"carb":10.92,"fiber":2.22,"iron":0.66,"magnesium":17.11,"calcium":17.58,"vitaminD":null,"omega3":null},
-{"id":9000049,"type":"own","name":"Печенье Oreo (Орео)","calories":483,"protein":5.2,"fat":19.6,"carb":71.9,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":11},
-{"id":9000050,"type":"own","name":"Лосось, соленый (слабосоленый)","calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null}
+{"id":9000048,"type":"own","name":"Салат винегрет","calories":82.5,"protein":1.36,"fat":4.5,"carb":10,"fiber":2.09,"iron":0.62,"magnesium":16.01,"calcium":21.85,"vitaminD":null,"omega3":null},
+{"id":9000049,"type":"own","name":"Печенье Oreo (Орео)","calories":491,"protein":4.7,"fat":21,"carb":68,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":9.5},
+{"id":9000050,"type":"own","name":"Лосось, соленый (слабосоленый)","calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},
+{"id":9000051,"type":"own","name":"Сало копченое","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null}
 ]
