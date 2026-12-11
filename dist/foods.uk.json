@@ -8012,11 +8012,11 @@
 {"id":2705701,"type":"fndds","name":"Трайфл","calories":169,"protein":3.52,"fat":7.15,"carb":23.2,"fiber":0.4,"iron":0.83,"magnesium":10,"calcium":73,"vitaminD":0.5,"omega3":2},
 {"id":2705702,"type":"fndds","name":"Тірамісу","calories":353,"protein":5.65,"fat":23.9,"carb":29.4,"fiber":0.6,"iron":1.12,"magnesium":16,"calcium":65,"vitaminD":0.6,"omega3":16},
 {"id":2705703,"type":"fndds","name":"Білий соус або підлива","calories":144,"protein":3.84,"fat":10.2,"carb":9.21,"fiber":0.2,"iron":0.34,"magnesium":13,"calcium":121,"vitaminD":1.2,"omega3":2},
-{"id":2705704,"type":"fndds","name":"Сир","calories":381,"protein":20.7,"fat":31.3,"carb":4.33,"fiber":0,"iron":0.39,"magnesium":28,"calcium":849,"vitaminD":3,"omega3":12},
+{"id":2705704,"type":"fndds","name":"Сир, твердий","calories":381,"protein":20.7,"fat":31.3,"carb":4.33,"fiber":0,"iron":0.39,"magnesium":28,"calcium":849,"vitaminD":3,"omega3":12},
 {"id":2705705,"type":"fndds","name":"Сир з блакитною пліснявою або рокфор","calories":353,"protein":21.4,"fat":28.7,"carb":2.34,"fiber":0,"iron":0.31,"magnesium":23,"calcium":528,"vitaminD":0.5,"omega3":0},
 {"id":2705706,"type":"fndds","name":"Сир брік","calories":371,"protein":23.2,"fat":29.7,"carb":2.79,"fiber":0,"iron":0.43,"magnesium":24,"calcium":674,"vitaminD":0.5,"omega3":0},
 {"id":2705707,"type":"fndds","name":"Камамбер","calories":300,"protein":19.8,"fat":24.3,"carb":0.46,"fiber":0,"iron":0.33,"magnesium":20,"calcium":388,"vitaminD":0.4,"omega3":0},
-{"id":2705708,"type":"fndds","name":"Брі","calories":334,"protein":20.8,"fat":27.7,"carb":0.45,"fiber":0,"iron":0.5,"magnesium":20,"calcium":184,"vitaminD":0.5,"omega3":0},
+{"id":2705708,"type":"fndds","name":"Сир брі","calories":334,"protein":20.8,"fat":27.7,"carb":0.45,"fiber":0,"iron":0.5,"magnesium":20,"calcium":184,"vitaminD":0.5,"omega3":0},
 {"id":2705709,"type":"fndds","name":"Сир чедер","calories":409,"protein":23.3,"fat":34,"carb":2.44,"fiber":0,"iron":0.16,"magnesium":27,"calcium":707,"vitaminD":0.6,"omega3":11},
 {"id":2705710,"type":"fndds","name":"Сир чедер, зниженої жирності","calories":316,"protein":27.4,"fat":20.4,"carb":2.67,"fiber":0,"iron":0.12,"magnesium":27,"calcium":761,"vitaminD":0.3,"omega3":6},
 {"id":2705711,"type":"fndds","name":"Сир чедер, знежирений","calories":157,"protein":32.1,"fat":0,"carb":7.14,"fiber":0,"iron":0,"magnesium":16,"calcium":893,"vitaminD":0.1,"omega3":0},
@@ -11782,7 +11782,7 @@
 {"id":2709471,"type":"fndds","name":"Картопля фрі, з чилі","calories":241,"protein":5.2,"fat":10.8,"carb":30.8,"fiber":3.6,"iron":1.17,"magnesium":31,"calcium":19,"vitaminD":0,"omega3":0},
 {"id":2709472,"type":"fndds","name":"Картопля, смажена","calories":197,"protein":1.92,"fat":13,"carb":18.4,"fiber":1.6,"iron":0.64,"magnesium":23,"calcium":9,"vitaminD":0,"omega3":0},
 {"id":2709473,"type":"fndds","name":"Смажена картопля по-домашньому, з ресторану або фастфуду","calories":213,"protein":1.87,"fat":15.2,"carb":17.9,"fiber":1.6,"iron":0.61,"magnesium":22,"calcium":9,"vitaminD":0,"omega3":0},
-{"id":2709474,"type":"fndds","name":"Смажена картопля по-домашньому, зі свіжої","calories":185,"protein":1.96,"fat":11.5,"carb":18.8,"fiber":1.6,"iron":0.65,"magnesium":23,"calcium":9,"vitaminD":0,"omega3":0},
+{"id":2709474,"type":"fndds","name":"Смажена картопля по-домашньому, зі свіжої картоплі","calories":185,"protein":1.96,"fat":11.5,"carb":18.8,"fiber":1.6,"iron":0.65,"magnesium":23,"calcium":9,"vitaminD":0,"omega3":0},
 {"id":2709475,"type":"fndds","name":"Смажена картопля по-домашньому, готова до розігрівання","calories":197,"protein":1.92,"fat":13,"carb":18.4,"fiber":1.6,"iron":0.64,"magnesium":23,"calcium":9,"vitaminD":0,"omega3":0},
 {"id":2709476,"type":"fndds","name":"Смажена картопля по-домашньому, з овочами","calories":173,"protein":1.72,"fat":11.8,"carb":15.6,"fiber":1.5,"iron":0.58,"magnesium":20,"calcium":11,"vitaminD":0,"omega3":0},
 {"id":2709477,"type":"fndds","name":"Деруни хешбраун","calories":217,"protein":2.62,"fat":11.5,"carb":28.2,"fiber":3.2,"iron":0.54,"magnesium":28,"calcium":17,"vitaminD":0,"omega3":0},
@@ -13173,5 +13173,6 @@
 {"id":9000048,"type":"own","name":"Салат вінегрет","calories":82.5,"protein":1.36,"fat":4.5,"carb":10,"fiber":2.09,"iron":0.62,"magnesium":16.01,"calcium":21.85,"vitaminD":null,"omega3":null},
 {"id":9000049,"type":"own","name":"Печиво Oreo (Орео)","calories":491,"protein":4.7,"fat":21,"carb":68,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":9.5},
 {"id":9000050,"type":"own","name":"Лосось, солоний (слабосолений)","calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},
-{"id":9000051,"type":"own","name":"Сало копчене","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null}
+{"id":9000051,"type":"own","name":"Сало копчене","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
+{"id":9000052,"type":"own","name":"Сир плавлений «Вершковий», President (Президент)","calories":187,"protein":9.95,"fat":14.1,"carb":6.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":70}
 ]

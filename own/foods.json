@@ -49,5 +49,6 @@
 {"id":9000048,"recipe":[[169146,70],[170440,50],[170394,30],[169279,30],[170104,10],[2709795,6],[171017,10],[168558,25]],"en":"Vinaigrette salad","uk":"Салат вінегрет","ru":"Салат винегрет"},
 {"id":9000049,"label":{"calories":491,"protein":4.7,"fat":21,"carb":68},"pieceGrams":9.5,"en":"Cookies, OREO sandwich","uk":"Печиво Oreo (Орео)","ru":"Печенье Oreo (Орео)"},
 {"id":9000050,"label":{"calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},"en":"Salmon, lightly salted","uk":"Лосось, солоний (слабосолений)","ru":"Лосось, соленый (слабосоленый)"},
-{"id":9000051,"label":{"calories":741,"protein":5.25,"fat":80,"carb":0},"en":"Lard, smoked","uk":"Сало копчене","ru":"Сало копченое"}
+{"id":9000051,"label":{"calories":741,"protein":5.25,"fat":80,"carb":0},"en":"Lard, smoked","uk":"Сало копчене","ru":"Сало копченое"},
+{"id":9000052,"label":{"calories":187,"protein":9.95,"fat":14.1,"carb":6.2},"pieceGrams":70,"en":"Processed cheese, creamy, President","uk":"Сир плавлений «Вершковий», President (Президент)","ru":"Сыр плавленый «Сливочный», President (Президент)"}
 ]

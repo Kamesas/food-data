@@ -13173,5 +13173,6 @@
 {"id":9000048,"type":"own","name":"Vinaigrette salad","calories":82.5,"protein":1.36,"fat":4.5,"carb":10,"fiber":2.09,"iron":0.62,"magnesium":16.01,"calcium":21.85,"vitaminD":null,"omega3":null},
 {"id":9000049,"type":"own","name":"Cookies, OREO sandwich","calories":491,"protein":4.7,"fat":21,"carb":68,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":9.5},
 {"id":9000050,"type":"own","name":"Salmon, lightly salted","calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},
-{"id":9000051,"type":"own","name":"Lard, smoked","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null}
+{"id":9000051,"type":"own","name":"Lard, smoked","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
+{"id":9000052,"type":"own","name":"Processed cheese, creamy, President","calories":187,"protein":9.95,"fat":14.1,"carb":6.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":70}
 ]
