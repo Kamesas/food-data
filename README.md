@@ -3,6 +3,7 @@
 A list of foods with their nutrients per 100 g. One JSON file per language.
 
 Three languages are built: `dist/foods.en.json`, `dist/foods.uk.json` and `dist/foods.ru.json`.
+The copy script copies only `en` and `uk`: no app has a Russian language yet.
 
 ## Contents
 
@@ -82,7 +83,7 @@ diaries store foods by id.
 
 ```
 npm run build:foods          # raw/usda/*.json + names/*.json -> dist/foods.<lang>.json
-npm run copy -- <app-dir>    # copy dist/foods.*.json into an app
+npm run copy -- <app-dir>    # copy dist/foods.{en,uk}.json into an app
 ```
 
 Translated names live in `names/<lang>.json` (id → name). Hand fixes go in

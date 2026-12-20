@@ -12,9 +12,12 @@ if (!targetDir) {
 
 const DIST_DIR = path.join(import.meta.dirname, "..", "dist");
 
-const files = fs
-  .readdirSync(DIST_DIR)
-  .filter((name) => /^foods\.[a-z]+\.json$/.test(name));
+// Russian is built, but no app has a Russian language yet, so it is not copied.
+const APP_LANGUAGES = ["en", "uk"];
+
+const files = APP_LANGUAGES.map((language) => `foods.${language}.json`).filter(
+  (name) => fs.existsSync(path.join(DIST_DIR, name)),
+);
 
 if (files.length === 0) {
   console.error(`No foods.*.json in ${DIST_DIR}. Run npm run build:foods first.`);
