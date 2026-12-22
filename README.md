@@ -7,13 +7,13 @@ The copy script copies only `en` and `uk`: no app has a Russian language yet.
 
 ## Contents
 
-13,175 foods in total:
+13,181 foods in total:
 
 | Type    | Count | What it is                       |
 | ------- | ----: | -------------------------------- |
 | `fndds` | 5,431 | cooked dishes (USDA FNDDS)       |
 | `sr`    | 7,693 | plain foods (USDA SR Legacy)     |
-| `own`   |    51 | our own foods (`own/foods.json`) |
+| `own`   |    57 | our own foods (`own/foods.json`) |
 
 ## Files
 
@@ -40,12 +40,12 @@ Each food is one object. All values are per 100 g.
 | `protein`   | g    |                                        |                 0 |
 | `fat`       | g    | total fat                              |                 0 |
 | `carb`      | g    | carbohydrate, by difference            |                 0 |
-| `fiber`     | g    |                                        |               562 |
-| `iron`      | mg   |                                        |                80 |
-| `magnesium` | mg   |                                        |               372 |
-| `calcium`   | mg   |                                        |                85 |
-| `vitaminD`  | µg   | D2 + D3                                |             2,608 |
-| `omega3`    | mg   | EPA + DHA only                         |             1,976 |
+| `fiber`     | g    |                                        |               570 |
+| `iron`      | mg   |                                        |                88 |
+| `magnesium` | mg   |                                        |               380 |
+| `calcium`   | mg   |                                        |                93 |
+| `vitaminD`  | µg   | D2 + D3                                |             2,622 |
+| `omega3`    | mg   | EPA + DHA only                         |             1,990 |
 | `pieceGrams` | g  | one piece: bar, candy, cookie, cone, egg. Only on foods that have it |  |
 
 Values are rounded to 2 decimal places. Every `null` is in an `sr` food:

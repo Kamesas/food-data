@@ -13169,10 +13169,15 @@
 {"id":9000044,"type":"own","name":"Мороженое, в вафельном стаканчике","calories":274.2,"protein":4.19,"fat":14.8,"carb":30.81,"fiber":0.45,"iron":0.83,"magnesium":13.25,"calcium":103.2,"vitaminD":0.26,"omega3":4.25,"pieceGrams":80},
 {"id":9000045,"type":"own","name":"Батончик Mars (Марс)","calories":448,"protein":4.4,"fat":16.7,"carb":69.3,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":51},
 {"id":9000046,"type":"own","name":"Шоколадное яйцо Kinder Surprise (Киндер Сюрприз)","calories":552,"protein":8.1,"fat":34.2,"carb":52.3,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":20},
-{"id":9000047,"type":"own","name":"Печень трески, консервированная","calories":613,"protein":4.2,"fat":65.7,"carb":1.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
+{"id":9000047,"type":"own","name":"Печень трески, консервированная","calories":613,"protein":4.2,"fat":65.7,"carb":1.2,"fiber":0,"iron":2.1,"magnesium":8,"calcium":10,"vitaminD":100,"omega3":9200},
 {"id":9000048,"type":"own","name":"Салат винегрет","calories":82.5,"protein":1.36,"fat":4.5,"carb":10,"fiber":2.09,"iron":0.62,"magnesium":16.01,"calcium":21.85,"vitaminD":null,"omega3":null},
 {"id":9000049,"type":"own","name":"Печенье Oreo (Орео)","calories":491,"protein":4.7,"fat":21,"carb":68,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":9.5},
 {"id":9000050,"type":"own","name":"Лосось, соленый (слабосоленый)","calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},
 {"id":9000051,"type":"own","name":"Сало копченое","calories":741,"protein":5.25,"fat":80,"carb":0,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
-{"id":9000052,"type":"own","name":"Сыр плавленый «Сливочный», President (Президент)","calories":187,"protein":9.95,"fat":14.1,"carb":6.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":70}
+{"id":9000052,"type":"own","name":"Плавленый сырок, «Сливочный», President (Президент)","calories":187,"protein":9.95,"fat":14.1,"carb":6.2,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null,"pieceGrams":70},
+{"id":9000053,"type":"own","name":"Зефир","calories":321,"protein":0.8,"fat":0.03,"carb":85,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
+{"id":9000054,"type":"own","name":"Лаваш, без начинки","calories":227,"protein":7.2,"fat":0.9,"carb":47.4,"fiber":null,"iron":null,"magnesium":null,"calcium":null,"vitaminD":null,"omega3":null},
+{"id":9000055,"type":"own","name":"Вареники, с картофелем","calories":166.66,"protein":4.43,"fat":2.26,"carb":31.64,"fiber":1.68,"iron":0.58,"magnesium":16.62,"calcium":12.51,"vitaminD":0.1,"omega3":2.86,"pieceGrams":30},
+{"id":9000056,"type":"own","name":"Вареники, с творогом","calories":181.16,"protein":9.16,"fat":3.21,"carb":28.18,"fiber":0.85,"iron":0.52,"magnesium":12,"calcium":47.18,"vitaminD":0.21,"omega3":4.88,"pieceGrams":30},
+{"id":9000057,"type":"own","name":"Отбивные куриные, в панировке, жареные","calories":219,"protein":24.6,"fat":9.99,"carb":6.01,"fiber":0.2,"iron":0.81,"magnesium":24,"calcium":13,"vitaminD":0,"omega3":7}
 ]

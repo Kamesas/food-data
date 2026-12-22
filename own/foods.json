@@ -45,10 +45,15 @@
 {"id":9000044,"recipe":[[167573,85],[175000,15]],"pieceGrams":80,"en":"Ice cream, in a wafer cup","uk":"Морозиво, у вафельному стаканчику","ru":"Мороженое, в вафельном стаканчике"},
 {"id":9000045,"label":{"calories":448,"protein":4.4,"fat":16.7,"carb":69.3},"pieceGrams":51,"en":"Candies, MARS bar","uk":"Батончик Mars (Марс)","ru":"Батончик Mars (Марс)"},
 {"id":9000046,"label":{"calories":552,"protein":8.1,"fat":34.2,"carb":52.3},"pieceGrams":20,"en":"Candies, KINDER Surprise egg","uk":"Шоколадне яйце Kinder Surprise (Кіндер Сюрприз)","ru":"Шоколадное яйцо Kinder Surprise (Киндер Сюрприз)"},
-{"id":9000047,"label":{"calories":613,"protein":4.2,"fat":65.7,"carb":1.2},"en":"Cod liver, canned in own oil","uk":"Печінка тріски, консервована","ru":"Печень трески, консервированная"},
+{"id":9000047,"label":{"calories":613,"protein":4.2,"fat":65.7,"carb":1.2,"fiber":0,"iron":2.1,"magnesium":8,"calcium":10,"vitaminD":100,"omega3":9200},"en":"Cod liver, canned in own oil","uk":"Печінка тріски, консервована","ru":"Печень трески, консервированная"},
 {"id":9000048,"recipe":[[169146,70],[170440,50],[170394,30],[169279,30],[170104,10],[2709795,6],[171017,10],[168558,25]],"en":"Vinaigrette salad","uk":"Салат вінегрет","ru":"Салат винегрет"},
 {"id":9000049,"label":{"calories":491,"protein":4.7,"fat":21,"carb":68},"pieceGrams":9.5,"en":"Cookies, OREO sandwich","uk":"Печиво Oreo (Орео)","ru":"Печенье Oreo (Орео)"},
 {"id":9000050,"label":{"calories":201,"protein":17.8,"fat":14.4,"carb":0,"fiber":0,"iron":0.34,"magnesium":27,"calcium":9,"vitaminD":11,"omega3":1962},"en":"Salmon, lightly salted","uk":"Лосось, солоний (слабосолений)","ru":"Лосось, соленый (слабосоленый)"},
 {"id":9000051,"label":{"calories":741,"protein":5.25,"fat":80,"carb":0},"en":"Lard, smoked","uk":"Сало копчене","ru":"Сало копченое"},
-{"id":9000052,"label":{"calories":187,"protein":9.95,"fat":14.1,"carb":6.2},"pieceGrams":70,"en":"Processed cheese, creamy, President","uk":"Сир плавлений «Вершковий», President (Президент)","ru":"Сыр плавленый «Сливочный», President (Президент)"}
+{"id":9000052,"label":{"calories":187,"protein":9.95,"fat":14.1,"carb":6.2},"pieceGrams":70,"en":"Processed cheese, creamy, President","uk":"Плавлений сирок, «Вершковий», President (Президент)","ru":"Плавленый сырок, «Сливочный», President (Президент)"},
+{"id":9000053,"label":{"calories":321,"protein":0.8,"fat":0.03,"carb":85},"en":"Zefir (fruit marshmallow)","uk":"Зефір","ru":"Зефир"},
+{"id":9000054,"label":{"calories":227,"protein":7.2,"fat":0.9,"carb":47.4},"en":"Lavash, plain","uk":"Лаваш, без начинки","ru":"Лаваш, без начинки"},
+{"id":9000055,"recipe":[[169761,300],[2710706,150],[171287,50],[170440,450],[2709795,60],[2710192,15]],"pieceGrams":30,"en":"Varenyky, with potato","uk":"Вареники, з картоплею","ru":"Вареники, с картофелем"},
+{"id":9000056,"recipe":[[169761,300],[2710706,150],[171287,80],[2705748,344],[2705749,56],[169655,20]],"pieceGrams":30,"en":"Varenyky, with cottage cheese","uk":"Вареники, з кисломолочним сиром","ru":"Вареники, с творогом"},
+{"id":9000057,"base":2705975,"fat":9.99,"en":"Chicken chop, pounded, breaded, fried","uk":"Відбивні курячі, у паніровці, смажені","ru":"Отбивные куриные, в панировке, жареные"}
 ]
