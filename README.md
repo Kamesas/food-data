@@ -59,7 +59,8 @@ FNDDS has no missing values.
   "Сметана, 18% жиру".
 - Different foods can share a Ukrainian name when the English names differ only in
   details that do not matter in Ukrainian. An app that hides repeated names shows
-  only one of them, so a hand fix must not reuse an existing name.
+  only one of them, so a hand fix must not reuse an existing name. The exception is
+  `169779`: it is named "Вареники" like `2708720`, so search shows only one. Both have the same numbers.
 
 ## Own foods
 
